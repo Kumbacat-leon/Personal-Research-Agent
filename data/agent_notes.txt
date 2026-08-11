@@ -1,0 +1,13 @@
+Retrieval-Augmented Generation, commonly called RAG, is a technique that combines information retrieval with large language models.
+
+A RAG system first searches an external knowledge source for information relevant to a user's question. The retrieved information is then provided to the language model as additional context.
+
+A typical RAG pipeline contains document loading, text chunking, indexing, retrieval, context construction, and answer generation.
+
+The retrieval component helps the system use information that may not be stored inside the language model's parameters.
+
+Tool calling allows an AI agent to use external functions such as calculators, databases, search systems, and APIs.
+
+Agent memory can store information from previous interactions. Short-term memory usually maintains recent conversation context, while long-term memory can preserve useful information across multiple sessions.
+
+An Agent Router decides which component should handle a user request. For example, mathematical questions can be sent to a calculator, document questions can be sent to RAG, and general questions can be sent directly to an LLM.
